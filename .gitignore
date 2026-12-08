@@ -1,0 +1,12 @@
+# Gözcü'nün kendi verisi (veritabanı ve log) depoya girmez
+veri/
+*.db
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/

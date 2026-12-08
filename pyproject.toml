@@ -1,0 +1,19 @@
+[project]
+name = "gozcu"
+version = "1.0.0"
+description = "Döviz, altın ve kripto fiyatlarını toplayan, saklayan ve eşik alarmı veren veri hattı"
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31", "tzdata>=2024.1"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+gozcu = "gozcu.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["gozcu*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

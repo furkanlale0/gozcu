@@ -1,0 +1,9 @@
+{
+  "Update_Date": "2026-12-08 01:05:01",
+  "USD": {"Buying": 51.0051, "Type": "Currency", "Selling": 51.0111, "Change": 0.01},
+  "EUR": {"Buying": 55.3012, "Type": "Currency", "Selling": 55.3398, "Change": -0.12},
+  "GRA": {"Selling": 6200.51, "Type": "Gold", "Name": "GRAMALTIN", "Change": -0.01, "Buying": 6199.53},
+  "CEYREKALTIN": {"Selling": 10297, "Type": "Gold", "Name": "CEYREKALTIN", "Change": -0.05, "Buying": 10130},
+  "GUMUS": {"Selling": "78,45", "Type": "Gold", "Name": "GUMUS", "Change": "%0,35", "Buying": "78,10"},
+  "XU100": {"Selling": 11250.4, "Type": "Index", "Change": 0.8, "Buying": 11250.4}
+}

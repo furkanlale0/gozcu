@@ -1,0 +1,5 @@
+{
+  "bitcoin": {"try": 4512345.67, "try_24h_change": 1.8421, "last_updated_at": 1796710800},
+  "ethereum": {"try": 162345.12, "try_24h_change": -0.5123, "last_updated_at": 1796710790},
+  "solana": {"try": 7150.4, "try_24h_change": 3.1, "last_updated_at": 1796710795}
+}
