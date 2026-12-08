@@ -44,7 +44,7 @@ def ayristir(veri: dict, kalemler: dict[str, str] | None = None) -> list[Fiyat]:
         if not isinstance(kalem, dict):
             continue
         satis = sayiya_cevir(kalem.get("Selling"))
-        if satis is None:
+        if satis is None or satis <= 0:  # boş ya da 0 gelen fiyat geçersizdir
             continue
         fiyatlar.append(
             Fiyat(

@@ -44,7 +44,7 @@ def ayristir(xml_verisi: bytes | str, dovizler: list[str] | None = None) -> list
         birim = sayiya_cevir(doviz.findtext("Unit")) or 1  # JPY gibi kurlar 100 birim üzerinden gelir
         alis = sayiya_cevir(doviz.findtext("ForexBuying"))
         satis = sayiya_cevir(doviz.findtext("ForexSelling"))
-        if satis is None:
+        if satis is None or satis <= 0:  # boş ya da 0 gelen fiyat geçersizdir
             continue  # Satış fiyatı yoksa bu kaydı atlıyoruz
 
         fiyatlar.append(

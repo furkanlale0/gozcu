@@ -50,6 +50,7 @@ def test_truncgil_ayristir():
     assert sozluk["GRAM_GUMUS"].satis == 78.45          # Türkçe metin biçimi
     assert sozluk["GRAM_GUMUS"].degisim_yuzde == 0.35
     assert "XU100" not in sozluk                       # ayarlarda olmayan kalem alınmaz
+    assert "YARIM_ALTIN" not in sozluk                 # 0 gelen fiyat atlanmalı
     assert "TAM_ALTIN" not in sozluk                   # veride olmayan kalem sorun çıkarmaz
     # 2026-12-08 01:05:01 İstanbul = 2026-12-07 22:05:01 UTC
     assert sozluk["USD"].zaman == datetime(2026, 12, 7, 22, 5, 1, tzinfo=timezone.utc)

@@ -40,7 +40,7 @@ def ayristir(veri: dict, kriptolar: dict[str, str] | None = None) -> list[Fiyat]
         if not isinstance(kalem, dict):
             continue
         satis = sayiya_cevir(kalem.get("try"))
-        if satis is None:
+        if satis is None or satis <= 0:  # boş ya da 0 gelen fiyat geçersizdir
             continue
 
         # Kaynağın son güncelleme zamanı (Unix saniyesi) varsa onu kullanırız

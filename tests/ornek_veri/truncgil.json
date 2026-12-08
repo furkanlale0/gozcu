@@ -5,5 +5,6 @@
   "GRA": {"Selling": 6200.51, "Type": "Gold", "Name": "GRAMALTIN", "Change": -0.01, "Buying": 6199.53},
   "CEYREKALTIN": {"Selling": 10297, "Type": "Gold", "Name": "CEYREKALTIN", "Change": -0.05, "Buying": 10130},
   "GUMUS": {"Selling": "78,45", "Type": "Gold", "Name": "GUMUS", "Change": "%0,35", "Buying": "78,10"},
+  "YARIMALTIN": {"Selling": 0, "Type": "Gold", "Name": "YARIMALTIN", "Change": 0.0, "Buying": 0},
   "XU100": {"Selling": 11250.4, "Type": "Index", "Change": 0.8, "Buying": 11250.4}
 }

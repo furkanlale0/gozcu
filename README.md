@@ -13,7 +13,7 @@ Döviz, altın ve kripto fiyatlarını düzenli olarak toplayan, kendi veritaban
   | Kaynak | Ne alınıyor | Sıklık |
   | --- | --- | --- |
   | [TCMB](https://www.tcmb.gov.tr/kurlar/today.xml) | Resmi döviz kurları (USD, EUR, GBP, CHF) | Günde bir bülten |
-  | [Truncgil Finans](https://finans.truncgil.com/v4/today.json) | Serbest piyasa döviz, gram/çeyrek/yarım/tam/ons altın, gümüş | Gün içinde sık |
+  | [Truncgil Finans](https://finans.truncgil.com/v4/today.json) | Serbest piyasa döviz, gram/çeyrek/yarım/tam altın, gümüş | Gün içinde sık |
   | [CoinGecko](https://www.coingecko.com/en/api) | BTC, ETH, SOL (TL cinsinden) | Gün içinde sık |
 
 - **Dönüştürme:** Her kaynağın farklı biçimdeki verisi (XML, JSON, Türkçe sayı biçimi `6.200,51`, İstanbul saati) tek bir ortak modele (`Fiyat`) çevrilir. Bütün zamanlar UTC olarak saklanır.
@@ -93,7 +93,7 @@ python -m gozcu disa-aktar BTC --dosya btc.csv   # CSV'ye aktar (Excel'de açıl
 python -m gozcu durum                            # Son toplamalar başarılı mı?
 ```
 
-Varlık adları: `USD`, `EUR`, `GBP`, `CHF`, `GRAM_ALTIN`, `CEYREK_ALTIN`, `YARIM_ALTIN`, `TAM_ALTIN`, `ONS_ALTIN`, `GRAM_GUMUS`, `BTC`, `ETH`, `SOL`. Listeyi `gozcu/ayarlar.py` dosyasından değiştirebilirsiniz.
+Varlık adları: `USD`, `EUR`, `GBP`, `CHF`, `GRAM_ALTIN`, `CEYREK_ALTIN`, `YARIM_ALTIN`, `TAM_ALTIN`, `GRAM_GUMUS`, `BTC`, `ETH`, `SOL`. Listeyi `gozcu/ayarlar.py` dosyasından değiştirebilirsiniz.
 
 Örnek çıktı:
 
